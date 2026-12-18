@@ -31,6 +31,70 @@ To write a Python program that uses **Hierarchical Inheritance** to input and di
 5. Display collected information using class methods.
 
 ## Program
-Add code here
+~~~
+class Details:
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+
+    def getName(self):
+        return self.name
+
+    def getAge(self):
+        return self.age
+
+
+class Employee(Details):
+    def __init__(self, name, age, employee_id, department):
+        super().__init__(name, age)
+        self.employee_id = employee_id
+        self.department = department
+
+    def getEmployeeDetails(self):
+        print("\n--- Employee Details ---")
+        print(f"Name       : {self.getName()}")
+        print(f"Age        : {self.getAge()}")
+        print(f"Employee ID: {self.employee_id}")
+        print(f"Department : {self.department}")
+
+
+class Patient(Details):
+    def __init__(self, name, age, patient_id, disease):
+        super().__init__(name, age)
+        self.patient_id = patient_id
+        self.disease = disease
+
+    def getPatientDetails(self):
+        print("\n--- Patient Details ---")
+        print(f"Name      : {self.getName()}")
+        print(f"Age       : {self.getAge()}")
+        print(f"Patient ID: {self.patient_id}")
+        print(f"Disease   : {self.disease}")
+
+
+# Input for Employee
+print("Enter Employee Details:")
+emp_name = input("Name: ")
+emp_age = int(input("Age: "))
+emp_id = input("Employee ID: ")
+emp_dept = input("Department: ")
+emp = Employee(emp_name, emp_age, emp_id, emp_dept)
+
+# Input for Patient
+print("\nEnter Patient Details:")
+pat_name = input("Name: ")
+pat_age = int(input("Age: "))
+pat_id = input("Patient ID: ")
+pat_disease = input("Disease: ")
+pat = Patient(pat_name, pat_age, pat_id, pat_disease)
+
+# Display collected information
+emp.getEmployeeDetails()
+pat.getPatientDetails()
+~~~
 ## Sample Output
+
+<img width="316" height="630" alt="Screenshot 2026-12-18 205146" src="https://github.com/user-attachments/assets/9bbca0c3-7688-4946-af3e-d007b013beda" />
+## result
+Thus the give program was completed successfully.
 
