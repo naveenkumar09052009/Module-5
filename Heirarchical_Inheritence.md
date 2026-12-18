@@ -95,6 +95,7 @@ pat.getPatientDetails()
 ## Sample Output
 
 <img width="316" height="630" alt="Screenshot 2026-12-18 205146" src="https://github.com/user-attachments/assets/9bbca0c3-7688-4946-af3e-d007b013beda" />
+
 ## result
 Thus the give program was completed successfully.
 
